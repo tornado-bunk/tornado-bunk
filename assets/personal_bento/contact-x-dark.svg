@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 38" width="84" height="38" role="img" aria-label="X">
+  <!-- Pill Background -->
+  <rect x="1" y="1" width="82" height="36" rx="19" fill="#15181C" stroke="#2A2F37" stroke-width="1.4"/>
+
+  <!-- Icon -->
+  <line x1="16.5" y1="25.5" x2="29.5" y2="12.5" stroke="#F3EFE8" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="16.5,12.5 20.3,12.5 29.5,25.5 25.7,25.5" fill="#15181C" stroke="#F3EFE8" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="40" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3EFE8">X</text>
+
+  <!-- Arrow with Link -->
+  <path d="M 63 22 L 69 16 M 64.5 16 L 69 16 L 69 20.5"
+        fill="none" stroke="#7D766B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

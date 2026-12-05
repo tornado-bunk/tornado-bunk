@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 38" width="108" height="38" role="img" aria-label="Email">
+  <!-- Pill Background -->
+  <rect x="1" y="1" width="106" height="36" rx="19" fill="#FAF6F0" stroke="#E3DACB" stroke-width="1.4"/>
+
+  <!-- Icon -->
+  <rect x="14.5" y="12.5" width="17" height="13" rx="2.5" fill="none" stroke="#1A1E22" stroke-width="1.7"/>
+  <path d="M 15.5 14 L 23 19.5 L 30.5 14" fill="none" stroke="#1A1E22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="40" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1A1E22">Email</text>
+
+  <!-- Arrow with Link -->
+  <path d="M 87 22 L 93 16 M 88.5 16 L 93 16 L 93 20.5"
+        fill="none" stroke="#8B8174" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

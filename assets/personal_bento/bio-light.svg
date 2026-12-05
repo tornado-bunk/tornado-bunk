@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 110" width="840" height="110" role="img" aria-label="About">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#F4EDE2"/>
+    </linearGradient>
+  </defs>
+  <!-- Card Background -->
+  <rect x="1" y="1" width="838" height="108" rx="22" fill="url(#bg)" stroke="#E3DACB" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8B8174">ABOUT</text>
+  <text x="812" y="30" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8B8174">COSENZA, IT</text>
+
+  <!-- Texts -->
+  <text x="28" y="59" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#2D3238">Computer Science student at Università della Calabria.</text>
+  <text x="28" y="83" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#2D3238">I build apps, utilities, and whatever I happen to need, or whatever catches my nerdy curiosity.</text>
+</svg>

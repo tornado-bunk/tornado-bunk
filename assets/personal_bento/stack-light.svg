@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 218" width="840" height="218" role="img" aria-label="Tech Stack">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#F4EDE2"/>
+    </linearGradient>
+  </defs>
+  <!-- Card Background -->
+  <rect x="1" y="1" width="838" height="216" rx="22" fill="url(#bg)" stroke="#E3DACB" stroke-width="1.5"/>
+
+  <!-- Languages -->
+  <text x="28" y="49" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8B8174">LANGUAGES</text>
+  <rect x="154" y="32" width="60" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="165.5" cy="45.0" r="3.4" fill="#E07A38"/>
+  <text x="174.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Java</text>
+  <rect x="222" y="32" width="71" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="233.5" cy="45.0" r="3.4" fill="#4B8BBE"/>
+  <text x="242.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Python</text>
+  <rect x="301" y="32" width="49" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="312.5" cy="45.0" r="3.4" fill="#00ADD8"/>
+  <text x="321.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Go</text>
+  <rect x="358" y="32" width="93" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="369.5" cy="45.0" r="3.4" fill="#D9B63B"/>
+  <text x="378.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">JavaScript</text>
+  <rect x="459" y="32" width="93" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="470.5" cy="45.0" r="3.4" fill="#3178C6"/>
+  <text x="479.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">TypeScript</text>
+  <rect x="560" y="32" width="66" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="571.5" cy="45.0" r="3.4" fill="#8A63D2"/>
+  <text x="580.5" y="49.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Kotlin</text>
+  <line x1="28" y1="66" x2="812" y2="66" stroke="#E8DFD1" stroke-width="1"/>
+
+  <!-- Frameworks -->
+  <text x="28" y="93" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8B8174">FRAMEWORKS</text>
+  <rect x="154" y="76" width="68" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="165.5" cy="89.0" r="3.4" fill="#6DB33F"/>
+  <text x="174.5" y="93.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Spring</text>
+  <rect x="230" y="76" width="75" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="241.5" cy="89.0" r="3.4" fill="#5FA04E"/>
+  <text x="250.5" y="93.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Node.js</text>
+  <rect x="313" y="76" width="72" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="324.5" cy="89.0" r="3.4" fill="#7A828C"/>
+  <text x="333.5" y="93.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Next.js</text>
+  <rect x="393" y="76" width="75" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="404.5" cy="89.0" r="3.4" fill="#DD3B4B"/>
+  <text x="413.5" y="93.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Angular</text>
+  <rect x="476" y="76" width="64" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="487.5" cy="89.0" r="3.4" fill="#5C6773"/>
+  <text x="496.5" y="93.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Unity</text>
+  <line x1="28" y1="110" x2="812" y2="110" stroke="#E8DFD1" stroke-width="1"/>
+
+  <!-- Databases -->
+  <text x="28" y="137" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8B8174">DATABASES</text>
+  <rect x="154" y="120" width="99" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="165.5" cy="133.0" r="3.4" fill="#4E7EA8"/>
+  <text x="174.5" y="137.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">PostgreSQL</text>
+  <rect x="261" y="120" width="74" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="272.5" cy="133.0" r="3.4" fill="#4479A1"/>
+  <text x="281.5" y="137.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">MySQL</text>
+  <rect x="343" y="120" width="72" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="354.5" cy="133.0" r="3.4" fill="#5A9FD4"/>
+  <text x="363.5" y="137.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">SQLite</text>
+  <line x1="28" y1="154" x2="812" y2="154" stroke="#E8DFD1" stroke-width="1"/>
+
+  <!-- Infra & Tools -->
+  <text x="28" y="181" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8B8174">INFRA &amp; TOOLS</text>
+  <rect x="154" y="164" width="71" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="165.5" cy="177.0" r="3.4" fill="#2496ED"/>
+  <text x="174.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Docker</text>
+  <rect x="233" y="164" width="64" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="244.5" cy="177.0" r="3.4" fill="#D4A024"/>
+  <text x="253.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Linux</text>
+  <rect x="305" y="164" width="64" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="316.5" cy="177.0" r="3.4" fill="#009639"/>
+  <text x="325.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Nginx</text>
+  <rect x="377" y="164" width="51" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="388.5" cy="177.0" r="3.4" fill="#E85A3C"/>
+  <text x="397.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Git</text>
+  <rect x="436" y="164" width="71" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="447.5" cy="177.0" r="3.4" fill="#7A828C"/>
+  <text x="456.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">GitHub</text>
+  <rect x="515" y="164" width="89" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="526.5" cy="177.0" r="3.4" fill="#F38020"/>
+  <text x="535.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">Cloudflare</text>
+  <rect x="612" y="164" width="58" height="26" rx="13.0" fill="#EFE7DA" stroke="#E1D7C7" stroke-width="1"/>
+  <circle cx="623.5" cy="177.0" r="3.4" fill="#4285F4"/>
+  <text x="632.5" y="181.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#2D3238">GCP</text>
+</svg>

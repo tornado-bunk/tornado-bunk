@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 38" width="121" height="38" role="img" aria-label="Website">
+  <!-- Pill Background -->
+  <rect x="1" y="1" width="119" height="36" rx="19" fill="#15181C" stroke="#2A2F37" stroke-width="1.4"/>
+
+  <!-- Icon -->
+  <circle cx="23" cy="19" r="8" fill="none" stroke="#F3EFE8" stroke-width="1.7"/>
+  <ellipse cx="23" cy="19" rx="3.8" ry="8" fill="none" stroke="#F3EFE8" stroke-width="1.5"/>
+  <line x1="15.2" y1="19" x2="30.8" y2="19" stroke="#F3EFE8" stroke-width="1.5"/>
+
+  <!-- Label -->
+  <text x="40" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3EFE8">Website</text>
+
+  <!-- Arrow with Link -->
+  <path d="M 100 22 L 106 16 M 101.5 16 L 106 16 L 106 20.5"
+        fill="none" stroke="#7D766B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

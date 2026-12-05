@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 133 38" width="133" height="38" role="img" aria-label="Instagram">
+  <!-- Pill Background -->
+  <rect x="1" y="1" width="131" height="36" rx="19" fill="#15181C" stroke="#2A2F37" stroke-width="1.4"/>
+
+  <!-- Icon -->
+  <rect x="15" y="11" width="16" height="16" rx="4.5" fill="none" stroke="#F3EFE8" stroke-width="1.7"/>
+  <circle cx="23" cy="19" r="3.6" fill="none" stroke="#F3EFE8" stroke-width="1.7"/>
+  <circle cx="27.6" cy="14.4" r="1" fill="#F3EFE8"/>
+
+  <!-- Label -->
+  <text x="40" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3EFE8">Instagram</text>
+
+  <!-- Arrow with Link -->
+  <path d="M 112 22 L 118 16 M 113.5 16 L 118 16 L 118 20.5"
+        fill="none" stroke="#7D766B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
