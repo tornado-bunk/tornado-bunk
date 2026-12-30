@@ -10,12 +10,7 @@
   <img src="./assets/personal_bento/bio-light.svg" width="98.5%" alt="About" />
 </picture>
 
-<a href="https://github.com/tornado-bunk/WheelUnlock">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/personal_bento/wheelunlock-dark.svg" />
-    <img src="./assets/personal_bento/wheelunlock-light.svg" width="98.5%" alt="WheelUnlock" />
-  </picture>
-</a>
+<a href="https://github.com/tornado-bunk/StandMac"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/personal_bento/standmac-dark.svg" /><img src="./assets/personal_bento/standmac-light.svg" width="48.5%" alt="StandMac" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/tornado-bunk/WheelUnlock"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/personal_bento/wheelunlock-dark.svg" /><img src="./assets/personal_bento/wheelunlock-light.svg" width="48.5%" alt="WheelUnlock" /></picture></a>
 
 <a href="https://github.com/tornado-bunk/SkyloongMonitorServer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/personal_bento/skyloong-dark.svg" /><img src="./assets/personal_bento/skyloong-light.svg" width="48.5%" alt="SkyloongMonitorServer" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/tornado-bunk/airbridge-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/personal_bento/airbridge-dark.svg" /><img src="./assets/personal_bento/airbridge-light.svg" width="48.5%" alt="airbridge-server" /></picture></a>
 
